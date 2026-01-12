@@ -1,0 +1,27 @@
+Formato → Convertir a texto sin formato
+{
+  "providerName": "Mi Canal Latino",
+  "language": "es-MX",
+  "lastUpdated": "2026-01-12T12:00:00Z",
+  "shortFormVideos": [
+    {
+      "id": "video1",
+      "title": "Mi primer programa",
+      "shortDescription": "Podcast y entretenimiento latino",
+      "thumbnail": "https://tusitio.com/thumb1.jpg",
+      "releaseDate": "2026-01-10",
+      "content": {
+        "dateAdded": "2026-01-10",
+        "videos": [
+          {
+            "url": "https://tusitio.com/video1.mp4",
+            "quality": "HD"
+          }
+        ],
+        "duration": 900
+      }
+    }
+  ]
+}
+
+
